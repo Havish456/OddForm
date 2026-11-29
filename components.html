@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101016">
+    <meta name="description" content="Explore adaptable Oddform interface components, color palettes, and interaction patterns.">
+    <title>Component playground — Oddform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body data-page="components">
+    <div class="cursor-glow" aria-hidden="true"><span></span><i></i><b></b></div>
+    <header class="topbar">
+      <a class="wordmark" href="index.html" aria-label="Oddform home"><span class="brand-mark">o</span> oddform<span class="wordmark-period">.</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="templates.html">Templates <span class="nav-count">09</span></a>
+        <a class="is-current" href="components.html" aria-current="page">Components</a>
+        <a href="about.html">About</a>
+      </nav>
+      <a class="header-cta" href="#component-playground">Play with the kit <span aria-hidden="true">↓</span></a>
+    </header>
+
+    <main>
+      <section class="page-hero components-hero">
+        <div class="page-hero-copy reveal">
+          <div class="eyebrow"><span class="eyebrow-pulse"></span> SMALL PARTS. BIG PERSONALITY.</div>
+          <h1>Good interfaces<br>start with <span>good pieces.</span></h1>
+          <p>A hands-on kit of buttons, cards, fields, and the details between them. Start with a component; leave with a system that feels like yours.</p>
+        </div>
+        <div class="component-hero-art" aria-hidden="true">
+          <div class="component-hero-card component-hero-card-back"><span>ODDFORM UI / 001</span><strong>MAKE<br>IT CLICK.</strong><i>↗</i></div>
+          <div class="component-hero-card component-hero-card-front"><span>BUILT TO BE REMIXED</span><b>✳</b><i>01 — 06</i></div>
+          <div class="component-hero-orbit"></div>
+        </div>
+        <div class="page-hero-foot"><span>PLAIN HTML. CSS. A LITTLE INTERACTION.</span><span>COMPONENTS <b>✳</b></span></div>
+      </section>
+
+      <section class="component-intro">
+        <div class="eyebrow"><span class="eyebrow-line"></span> THE PARTS DEPARTMENT</div>
+        <h2>Less scaffolding.<br><span>More character.</span></h2>
+        <p>These are real, responsive interface patterns—not screenshots. Try the controls, switch the palette, and treat every piece as a starting point instead of a rule.</p>
+        <div class="component-facts"><span><b>06</b> COMPONENT FAMILIES</span><span><b>03</b> COLOR DIRECTIONS</span><span><b>00</b> DEPENDENCIES</span></div>
+      </section>
+
+      <section class="component-playground" id="component-playground">
+        <div class="component-section-heading reveal">
+          <div><div class="eyebrow"><span class="eyebrow-line"></span> THE PLAYGROUND <span class="collection-count">01 — 06</span></div><h2>Mix, match,<br><span>make it yours.</span></h2></div>
+          <p>One compact component system. Three different moods. The controls below change the actual components—not just the labels.</p>
+        </div>
+
+        <div class="component-stage" data-palette="lime">
+          <div class="palette-bar">
+            <div><span class="component-label">COLOR DIRECTION</span><span class="palette-name" id="palette-name">Soft signal</span></div>
+            <div class="palette-switch" role="group" aria-label="Choose a color palette">
+              <button type="button" class="palette-button is-active" data-palette="lime" aria-pressed="true"><i></i> Soft signal</button>
+              <button type="button" class="palette-button" data-palette="violet" aria-pressed="false"><i></i> Ultraviolet</button>
+              <button type="button" class="palette-button" data-palette="aqua" aria-pressed="false"><i></i> Cold fusion</button>
+            </div>
+            <div class="palette-swatches" aria-label="Current palette colors"><span data-color="accent"></span><span data-color="surface"></span><span data-color="ink"></span><code id="palette-hex">#D7FF70 · #17171E · #F4F3F8</code></div>
+          </div>
+
+          <div class="component-grid">
+            <section class="component-card demo-buttons">
+              <div class="component-card-heading"><span class="component-label">01 / ACTIONS</span><span>Buttons</span></div>
+              <div class="button-samples">
+                <button type="button" class="button button-primary">Get started <span aria-hidden="true">↗</span></button>
+                <button type="button" class="button button-glass">See how it works <span aria-hidden="true">→</span></button>
+                <button type="button" class="icon-demo" aria-label="Add to favorites">✳</button>
+              </div>
+              <p>Clear hierarchy, tactile edges, a little reflected light.</p>
+            </section>
+
+            <section class="component-card demo-controls">
+              <div class="component-card-heading"><span class="component-label">02 / INPUT</span><span>Fields & filters</span></div>
+              <label class="demo-field"><span>Your email</span><input type="email" placeholder="you@somewhere.com"></label>
+              <div class="demo-filter-row" role="group" aria-label="Example filter options">
+                <button type="button" class="demo-chip is-selected" aria-pressed="true">All work</button>
+                <button type="button" class="demo-chip" aria-pressed="false">Selected</button>
+                <button type="button" class="demo-chip" aria-pressed="false">Archive</button>
+              </div>
+            </section>
+
+            <section class="component-card demo-project">
+              <div class="component-card-heading"><span class="component-label">03 / CONTENT</span><span>Feature card</span></div>
+              <div class="sample-project-art"><div class="sample-project-orb"></div><span>FORM<br>FOLLOWS<br>FEELING.</span><i>FIELD STUDY № 08</i></div>
+              <div class="sample-project-meta"><div><span class="component-label">DIGITAL / 2026</span><h3>Soft Focus</h3></div><button type="button" class="round-arrow" aria-label="View Soft Focus project">↗</button></div>
+            </section>
+
+            <section class="component-card demo-toggles">
+              <div class="component-card-heading"><span class="component-label">04 / PREFERENCES</span><span>Switches</span></div>
+              <button type="button" class="setting-row" aria-pressed="true"><span><b>Reduce the noise</b><small>Keep the interface calm and focused.</small></span><i class="toggle-switch"><b></b></i></button>
+              <button type="button" class="setting-row" aria-pressed="false"><span><b>Little surprises</b><small>Turn on the details that move.</small></span><i class="toggle-switch"><b></b></i></button>
+              <p class="setting-status" id="setting-status" aria-live="polite">Reduce the noise is on. Little surprises is off.</p>
+            </section>
+
+            <section class="component-card demo-feedback">
+              <div class="component-card-heading"><span class="component-label">05 / FEEDBACK</span><span>Toast message</span></div>
+              <div class="toast-demo"><span class="toast-symbol">✓</span><span><b>That worked nicely.</b><small>Your changes are right where you left them.</small></span><button type="button" aria-label="Dismiss message">×</button></div>
+              <button type="button" class="trigger-toast" id="trigger-toast">Show a toast <span>↗</span></button>
+              <p class="toast-status" id="toast-status" aria-live="polite"></p>
+            </section>
+
+            <section class="component-card demo-disclosure">
+              <div class="component-card-heading"><span class="component-label">06 / DETAILS</span><span>Disclosure</span></div>
+              <details class="demo-details">
+                <summary>What makes a component useful?<span>+</span></summary>
+                <p>A clear job, sensible defaults, and enough room for the next person to make it their own. That's the whole brief.</p>
+              </details>
+              <details class="demo-details">
+                <summary>Can I remix these styles?<span>+</span></summary>
+                <p>Please do. Change the palette, swap the type, and make the interactions fit your project.</p>
+              </details>
+            </section>
+          </div>
+          <div class="component-stage-footer"><span>BUILT FOR REAL PROJECTS, NOT JUST PRETTY SHOTS.</span><span>REMIX WITHOUT PERMISSION <b>✳</b></span></div>
+        </div>
+      </section>
+
+      <section class="component-cta">
+        <div class="eyebrow"><span class="eyebrow-pulse"></span> HAVE YOUR PIECES. MAKE YOUR THING.</div>
+        <h2>Put the parts<br><span>to work.</span></h2>
+        <div class="component-cta-actions"><a class="button button-primary" href="templates.html">Browse the templates <span>↗</span></a><a class="text-link" href="about.html">Meet the odd ideas <span>→</span></a></div>
+        <div class="component-cta-orbit" aria-hidden="true">✳</div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="wordmark" href="index.html"><span class="brand-mark">o</span> oddform<span class="wordmark-period">.</span></a>
+      <span>A tiny corner of the internet for big ideas.</span>
+      <nav aria-label="Footer navigation"><a href="templates.html">Templates</a><a href="components.html">Components</a><a href="about.html">About</a></nav>
+      <span class="footer-signoff">MADE FOR THE WEB <b>✳</b> 2026</span>
+    </footer>
+  </body>
+</html>

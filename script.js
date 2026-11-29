@@ -192,6 +192,81 @@ document.addEventListener("keydown", (event) => {
 
 if (grid) renderTemplates();
 
+const componentStage = document.querySelector(".component-stage");
+if (componentStage) {
+  const palettes = {
+    lime: { name: "Soft signal", hex: "#D7FF70 · #17171E · #F4F3F8" },
+    violet: { name: "Ultraviolet", hex: "#B89CFF · #241B38 · #F2EFFA" },
+    aqua: { name: "Cold fusion", hex: "#72DFD1 · #12333A · #EDF8F7" }
+  };
+  const paletteName = document.querySelector("#palette-name");
+  const paletteHex = document.querySelector("#palette-hex");
+  const settingStatus = document.querySelector("#setting-status");
+  const toastStatus = document.querySelector("#toast-status");
+  const toastDemo = document.querySelector(".toast-demo");
+  let toastTimer;
+
+  componentStage.addEventListener("click", (event) => {
+    const paletteButton = event.target.closest(".palette-button");
+    if (paletteButton) {
+      const palette = palettes[paletteButton.dataset.palette];
+      if (!palette) return;
+      componentStage.dataset.palette = paletteButton.dataset.palette;
+      componentStage.querySelectorAll(".palette-button").forEach((button) => {
+        const active = button === paletteButton;
+        button.classList.toggle("is-active", active);
+        button.setAttribute("aria-pressed", String(active));
+      });
+      paletteName.textContent = palette.name;
+      paletteHex.textContent = palette.hex;
+      return;
+    }
+
+    const filterButton = event.target.closest(".demo-chip");
+    if (filterButton) {
+      componentStage.querySelectorAll(".demo-chip").forEach((button) => {
+        const active = button === filterButton;
+        button.classList.toggle("is-selected", active);
+        button.setAttribute("aria-pressed", String(active));
+      });
+      return;
+    }
+
+    const settingButton = event.target.closest(".setting-row");
+    if (settingButton) {
+      settingButton.setAttribute("aria-pressed", String(settingButton.getAttribute("aria-pressed") !== "true"));
+      settingStatus.textContent = [...componentStage.querySelectorAll(".setting-row")]
+        .map((button) => `${button.querySelector("b").textContent} is ${button.getAttribute("aria-pressed") === "true" ? "on" : "off"}.`)
+        .join(" ");
+      return;
+    }
+
+    const favoriteButton = event.target.closest(".icon-demo");
+    if (favoriteButton) {
+      const active = favoriteButton.getAttribute("aria-pressed") !== "true";
+      favoriteButton.setAttribute("aria-pressed", String(active));
+      favoriteButton.classList.toggle("is-selected", active);
+      return;
+    }
+
+    if (event.target.closest("#trigger-toast")) {
+      window.clearTimeout(toastTimer);
+      toastDemo.hidden = false;
+      toastDemo.classList.remove("is-bouncing");
+      void toastDemo.offsetWidth;
+      toastDemo.classList.add("is-bouncing");
+      toastStatus.textContent = "Toast preview shown.";
+      toastTimer = window.setTimeout(() => toastDemo.classList.remove("is-bouncing"), 700);
+      return;
+    }
+
+    if (event.target.closest(".toast-demo > button")) {
+      toastDemo.hidden = true;
+      toastStatus.textContent = "Toast dismissed.";
+    }
+  });
+}
+
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 if (!reducedMotion && "IntersectionObserver" in window) {
   const revealObserver = new IntersectionObserver((entries, observer) => {
