@@ -3,94 +3,95 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f5f4ef">
+    <meta name="theme-color" content="#101016">
     <meta name="description" content="Distinctive, open-source website templates for people building things on the web.">
-    <title>Oddform — Templates with a point of view</title>
+    <title>Oddform — Make your next thing feel different</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
   </head>
-  <body>
+  <body data-page="home">
+    <div class="cursor-glow" aria-hidden="true"><span></span><i></i><b></b></div>
     <header class="topbar">
-      <a class="wordmark" href="#" aria-label="Oddform home"><span class="brand-mark">o</span> oddform<span class="wordmark-period">.</span></a>
+      <a class="wordmark" href="index.html" aria-label="Oddform home"><span class="brand-mark">o</span> oddform<span class="wordmark-period">.</span></a>
       <nav class="main-nav" aria-label="Main navigation">
-        <a href="#templates">Templates</a>
-        <a href="#about">About</a>
+        <a class="is-current" href="index.html" aria-current="page">Home</a>
+        <a href="templates.html">Templates <span class="nav-count">09</span></a>
+        <a href="about.html">About</a>
       </nav>
-      <span class="github-link"><span class="github-dot" aria-hidden="true"></span> Open source <span aria-hidden="true">✳</span></span>
+      <a class="header-cta" href="templates.html">Get inspired <span aria-hidden="true">↗</span></a>
     </header>
 
     <main>
-      <section class="hero" id="about">
-        <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-line"></span> THE ANTI-TEMPLATE TEMPLATE CLUB</div>
-          <h1>Good websites<br>have <span>a point of view.</span></h1>
-          <p class="hero-description">A growing collection of curious, considered website starters. Free to use, easy to remix, and never another “same-old” landing page.</p>
-          <a class="hero-cta" href="#templates">Find your starting point <span aria-hidden="true">↓</span></a>
-          <div class="hero-note"><span class="sparkle" aria-hidden="true">✳</span> Open source by nature. Yours by default.</div>
+      <section class="hero" id="home">
+        <div class="hero-noise" aria-hidden="true"></div>
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="eyebrow-pulse"></span> AN INDEPENDENT TEMPLATE CLUB <span class="eyebrow-index">— 001</span></div>
+          <h1>Default is<br>not a <span>direction.</span></h1>
+          <p class="hero-description">A fresh orbit of internet-ready starting points. Big personality, thoughtful details, absolutely no creative permission required.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="templates.html">Explore the collection <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="about.html">A little about us <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="hero-note"><span class="hero-note-star">✳</span> Free to use. Built to be remixed. Yours to make weird.</div>
         </div>
-        <div class="hero-art" aria-label="Abstract arrangement of template cards">
-          <div class="art-label">A LITTLE LESS<br>EXPECTED <span>↘</span></div>
+        <div class="hero-art reveal" aria-label="A playful 3D arrangement of design shapes">
+          <div class="art-orbit art-orbit-one"></div>
+          <div class="art-orbit art-orbit-two"></div>
+          <div class="art-disc art-disc-back"></div>
           <div class="art-card art-card-back">
-            <div class="art-back-top"><span>FIELD NOTES</span><span>NO. 08</span></div>
-            <div class="art-back-shape"></div>
-            <div class="art-back-lines"><i></i><i></i><i></i></div>
+            <div class="art-card-kicker"><span>ODDFORM®</span><span>VOL. 01</span></div>
+            <div class="art-poster-type">MAKE<br>ROOM FOR<br><i>WONDER.</i></div>
+            <div class="art-card-bottom"><span>INDEPENDENT BY DESIGN</span><span>↗</span></div>
           </div>
-          <div class="art-card art-card-front">
-            <div class="art-front-nav"><span>goodthings®</span><span>MENU&nbsp; +</span></div>
-            <div class="art-front-graphic"><span>THE<br>FUTURE<br>IS <em>ODD.</em></span><b>✳</b></div>
-            <div class="art-front-foot"><span>INDEPENDENT BY DESIGN</span><span>EST. 2025</span></div>
+          <div class="art-glass">
+            <span class="glass-index">A DIFFERENT KIND OF STARTER</span>
+            <div class="glass-sphere"></div>
+            <div class="glass-copy"><span>THE FUTURE</span><strong>IS<br>YOUR<br><em>SHAPE.</em></strong></div>
+            <div class="glass-bottom"><span>001 — 009</span><span>OPEN SOURCE</span></div>
           </div>
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
-          <span class="art-spark art-spark-one">✳</span>
-          <span class="art-spark art-spark-two">✳</span>
-          <div class="art-sticker">NO<br>DEFAULTS</div>
+          <div class="art-disc art-disc-front"></div>
+          <div class="art-float-tag">NO<br>DEFAULTS <span>✳</span></div>
+          <div class="art-side-note">A LITTLE<br>MORE ODD <span>↙</span></div>
         </div>
-        <div class="hero-index"><span>01 — 06</span><span>SCROLL TO EXPLORE</span><span>✳</span></div>
+        <div class="hero-index"><span>DESIGNED TO GET YOU SOMEWHERE DIFFERENT</span><span>SCROLL A LITTLE <b>↓</b></span></div>
       </section>
 
-      <section class="gallery-section" id="templates">
-        <div class="section-top">
+      <section class="signal-strip" aria-label="Project features">
+        <span>INDEPENDENT IDEAS</span><i>✳</i><span>ZERO TEMPLATE ENERGY</span><i>✳</i><span>OPEN SOURCE ALWAYS</span><i>✳</i><span>MAKE IT YOURS</span>
+      </section>
+
+      <section class="featured-section" id="featured">
+        <div class="section-top reveal">
           <div>
-            <div class="eyebrow"><span class="eyebrow-line"></span> THE COLLECTION <span class="collection-count" id="collection-count">06</span></div>
-            <h2>Start somewhere<br><span>interesting.</span></h2>
+            <div class="eyebrow"><span class="eyebrow-line"></span> A FEW GOOD STARTS <span class="collection-count">01 / 09</span></div>
+            <h2>Make a little<br><span>first impression.</span></h2>
           </div>
-          <p class="section-intro">Little sparks for your next big thing. Pick a vibe, peek inside, and make it your own.</p>
+          <div class="section-aside"><p>Fresh colors. Unexpected shapes. A point of view already in the room.</p><a class="arrow-link" href="templates.html">Browse all nine <span>↗</span></a></div>
         </div>
-        <div class="gallery-controls">
-          <div class="filter-list" role="group" aria-label="Filter templates">
-            <button class="filter-button is-active" data-filter="All" aria-pressed="true">All <span>06</span></button>
-            <button class="filter-button" data-filter="Portfolio" aria-pressed="false">Portfolio</button>
-            <button class="filter-button" data-filter="Studio" aria-pressed="false">Studio</button>
-            <button class="filter-button" data-filter="Commerce" aria-pressed="false">Commerce</button>
-            <button class="filter-button" data-filter="Editorial" aria-pressed="false">Editorial</button>
-          </div>
-          <label class="search-box">
-            <span class="search-icon" aria-hidden="true">⌕</span>
-            <input id="template-search" type="search" placeholder="Find your vibe..." autocomplete="off">
-            <kbd>/</kbd>
-          </label>
-        </div>
-        <div class="template-grid" id="template-grid" aria-live="polite"></div>
-        <p class="empty-state" id="empty-state" hidden>No templates found. Try a different search or filter.</p>
-        <div class="gallery-foot"><span>THOUGHTFULLY MADE. READY TO REMAKE.</span><span>MORE ODD THINGS COMING SOON <b>↗</b></span></div>
+        <div class="template-grid featured-grid" id="template-grid" data-mode="featured" aria-live="polite"></div>
+        <div class="featured-foot"><span>THREE WAYS TO GET YOUR WEIRD OUT</span><a href="templates.html">THE WHOLE COLLECTION <span>↗</span></a></div>
       </section>
 
-      <section class="join-section">
-        <div class="join-mark">✳</div>
-        <div><div class="eyebrow">YOUR NEXT TAB, SORTED</div><h2>Make something<br><span>worth looking at.</span></h2></div>
-        <a href="#templates" class="join-cta">Browse the collection <span aria-hidden="true">↗</span></a>
-        <div class="join-decoration" aria-hidden="true">ODD<br>IS GOOD</div>
+      <section class="manifesto-section" id="manifesto">
+        <div class="manifesto-symbol" aria-hidden="true">✳</div>
+        <div class="manifesto-copy reveal">
+          <div class="eyebrow"><span class="eyebrow-line"></span> A SMALL ACT OF CREATIVE DISOBEDIENCE</div>
+          <h2>Take the shortcut.<br><span>Skip the sameness.</span></h2>
+          <p>Good design shouldn’t need a big budget or a blank screen. Start with a solid idea, pull it apart, and turn it into the thing only you could make.</p>
+          <a class="button button-glass" href="about.html">Why Oddform exists <span>↗</span></a>
+        </div>
+        <div class="manifesto-orbit" aria-hidden="true"><div class="manifesto-sphere"></div><span>YOUR IDEA<br>GOES HERE</span></div>
       </section>
     </main>
 
     <footer class="footer">
-      <a class="wordmark" href="#"><span class="brand-mark">o</span> oddform<span class="wordmark-period">.</span></a>
+      <a class="wordmark" href="index.html"><span class="brand-mark">o</span> oddform<span class="wordmark-period">.</span></a>
       <span>A tiny corner of the internet for big ideas.</span>
-      <span>MADE FOR THE WEB <b>✳</b> 2025</span>
+      <nav aria-label="Footer navigation"><a href="templates.html">Templates</a><a href="about.html">About</a></nav>
+      <span class="footer-signoff">MADE FOR THE WEB <b>✳</b> 2026</span>
     </footer>
 
     <dialog class="preview-dialog" id="preview-dialog" aria-labelledby="dialog-title">
@@ -101,7 +102,7 @@
       <div class="preview-frame-wrap"><iframe id="preview-frame" title="Template live preview" sandbox=""></iframe></div>
       <div class="dialog-footer">
         <p id="dialog-description"></p>
-        <button class="copy-button" id="copy-button"><span aria-hidden="true">⎘</span> Copy HTML</button>
+        <button class="button button-primary copy-button" id="copy-button"><span aria-hidden="true">⎘</span> Copy HTML</button>
       </div>
       <p class="copy-status" id="copy-status" aria-live="polite"></p>
     </dialog>

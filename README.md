@@ -1,16 +1,18 @@
 # Oddform
 
-Oddform is a lightweight, no-build template gallery for front-end developers who want a more distinctive starting point. Browse six original concepts, filter by category, preview each one, and copy its standalone HTML.
+Oddform is a lightweight, no-build template club for front-end developers who want a more distinctive starting point. Explore the home, template collection, and about pages; browse nine original concepts; filter, preview, and copy standalone HTML.
 
 ## Run locally
 
-Open `index.html` in a browser. There are no package installs or build steps. Google Fonts load from Google Fonts when a network connection is available; the site uses system fallbacks otherwise.
+Open `index.html` in a browser. Use the navigation to move between the home page, `templates.html`, and `about.html`. There are no package installs or build steps. Google Fonts load from Google Fonts when a network connection is available; the site uses system fallbacks otherwise.
 
 ## Project files
 
-- `index.html` — page structure and preview dialog
-- `styles.css` — responsive layout and template-card styling
-- `script.js` — template content, filters, search, preview, and copy action
+- `index.html` — home page, featured templates, and preview dialog
+- `templates.html` — searchable, filterable template collection
+- `about.html` — project story and principles
+- `styles.css` — responsive layouts, glass treatments, and motion styling
+- `script.js` — template content, filters, search, previews, copy action, and pointer/scroll effects
 
 ## Name ideas
 

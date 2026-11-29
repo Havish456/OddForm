@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101016">
+    <meta name="description" content="Browse, filter, preview, and remix nine original Oddform website templates.">
+    <title>The collection — Oddform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body data-page="templates">
+    <div class="cursor-glow" aria-hidden="true"><span></span><i></i><b></b></div>
+    <header class="topbar">
+      <a class="wordmark" href="index.html" aria-label="Oddform home"><span class="brand-mark">o</span> oddform<span class="wordmark-period">.</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a class="is-current" href="templates.html" aria-current="page">Templates <span class="nav-count">09</span></a>
+        <a href="about.html">About</a>
+      </nav>
+      <a class="header-cta" href="#collection">Pick a starting point <span aria-hidden="true">↓</span></a>
+    </header>
+
+    <main>
+      <section class="page-hero collection-hero">
+        <div class="page-hero-copy reveal">
+          <div class="eyebrow"><span class="eyebrow-pulse"></span> AN OPEN TAB FOR WHAT'S NEXT</div>
+          <h1>Find your<br><span>starting point.</span></h1>
+          <p>Nine original, fully remixable website concepts. Choose a feeling, preview the details, then make the whole thing your own.</p>
+        </div>
+        <div class="collection-orbit" aria-hidden="true"><div class="collection-orbit-ring"></div><div class="collection-orbit-core">09<span>IDEAS<br>IN ORBIT</span></div><i>✳</i></div>
+        <div class="page-hero-foot"><span>ALL ORIGINAL. ALL OPEN SOURCE.</span><span>09 / 09 <b>✳</b></span></div>
+      </section>
+
+      <section class="gallery-section" id="collection">
+        <div class="section-top reveal">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> THE COLLECTION <span class="collection-count" id="collection-count">09</span></div>
+            <h2>Good ideas<br><span>look good here.</span></h2>
+          </div>
+          <p class="section-intro">The right mood is closer than you think. Browse by vibe, then jump right in.</p>
+        </div>
+        <div class="gallery-controls">
+          <div class="filter-list" role="group" aria-label="Filter templates">
+            <button class="filter-button is-active" data-filter="All" aria-pressed="true">All <span>09</span></button>
+            <button class="filter-button" data-filter="Portfolio" aria-pressed="false">Portfolio</button>
+            <button class="filter-button" data-filter="Studio" aria-pressed="false">Studio</button>
+            <button class="filter-button" data-filter="Commerce" aria-pressed="false">Commerce</button>
+            <button class="filter-button" data-filter="Editorial" aria-pressed="false">Editorial</button>
+          </div>
+          <label class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="template-search" type="search" placeholder="Find your vibe..." autocomplete="off">
+            <kbd>/</kbd>
+          </label>
+        </div>
+        <div class="template-grid" id="template-grid" data-mode="all" aria-live="polite"></div>
+        <p class="empty-state" id="empty-state" hidden>No templates found. Try a different search or filter.</p>
+        <div class="gallery-foot"><span>THOUGHTFULLY MADE. READY TO REMAKE.</span><span>MORE ODD THINGS COMING SOON <b>↗</b></span></div>
+      </section>
+      <section class="collection-cta">
+        <span class="eyebrow"><span class="eyebrow-pulse"></span> YOUR IDEA IS UP NEXT</span>
+        <h2>Good weird looks<br><span>good on you.</span></h2>
+        <a class="button button-primary" href="about.html">Get to know Oddform <span>↗</span></a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="wordmark" href="index.html"><span class="brand-mark">o</span> oddform<span class="wordmark-period">.</span></a>
+      <span>A tiny corner of the internet for big ideas.</span>
+      <nav aria-label="Footer navigation"><a href="templates.html">Templates</a><a href="about.html">About</a></nav>
+      <span class="footer-signoff">MADE FOR THE WEB <b>✳</b> 2026</span>
+    </footer>
+
+    <dialog class="preview-dialog" id="preview-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-header">
+        <div><span class="dialog-kicker">TEMPLATE PREVIEW</span><h2 id="dialog-title"></h2></div>
+        <button class="icon-button close-dialog" aria-label="Close preview">×</button>
+      </div>
+      <div class="preview-frame-wrap"><iframe id="preview-frame" title="Template live preview" sandbox=""></iframe></div>
+      <div class="dialog-footer">
+        <p id="dialog-description"></p>
+        <button class="button button-primary copy-button" id="copy-button"><span aria-hidden="true">⎘</span> Copy HTML</button>
+      </div>
+      <p class="copy-status" id="copy-status" aria-live="polite"></p>
+    </dialog>
+  </body>
+</html>

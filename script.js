@@ -1,5 +1,26 @@
 const templates = [
   {
+    id: "aura",
+    title: "Future / Form",
+    category: "Studio",
+    description: "An atmospheric launchpad for ambitious ideas.",
+    preview: `<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>*{box-sizing:border-box}body{margin:0;background:#111119;color:#f5f2fb;font:13px Arial,sans-serif}.nav{display:flex;justify-content:space-between;padding:22px 7%;font-size:10px;letter-spacing:1px}.nav b{color:#d7ff70}.hero{position:relative;min-height:77vh;padding:8vh 9%;display:flex;flex-direction:column;justify-content:center;overflow:hidden;background:radial-gradient(ellipse at 75% 40%,#554281 0,transparent 36%)}.orb{position:absolute;width:240px;height:240px;right:13%;top:19%;border:1px solid #d7ff707c;border-radius:50%;box-shadow:inset 0 0 60px #9eff7524,0 0 55px #a78bfa29}.orb:after{content:"";position:absolute;inset:30px;border:1px solid #a78bfa}.hero h1{position:relative;z-index:1;font-size:clamp(54px,11vw,120px);line-height:.78;letter-spacing:-.09em;margin:0}.hero h1 i{font-style:normal;color:#d7ff70}.hero p{position:relative;z-index:1;max-width:290px;color:#bab6c8;line-height:1.7;margin-top:27px}.cta{width:max-content;margin-top:10px;padding:13px 17px;border:1px solid #ffffff50;background:linear-gradient(140deg,#eaffb5,#d7ff70 60%,#acdb47);color:#171a13;font-size:10px;box-shadow:inset 0 1px #fff;}</style></head><body><nav class="nav"><b>FUTURE / FORM®</b><span>IDEAS IN A NEW LIGHT</span><span>MENU +</span></nav><main class="hero"><div class="orb"></div><h1>Design<br>the <i>next.</i></h1><p>We build luminous digital experiences for people making tomorrow happen.</p><span class="cta">Enter the future ↗</span></main></body></html>`
+  },
+  {
+    id: "kinetic",
+    title: "Luma Objects",
+    category: "Commerce",
+    description: "A future-facing storefront for thoughtful objects.",
+    preview: `<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>*{box-sizing:border-box}body{margin:0;background:#ddfcf5;color:#142d32;font:13px Arial,sans-serif}.nav{padding:21px 6%;display:flex;justify-content:space-between;font-size:10px;letter-spacing:.8px}.hero{margin:10px auto;width:90%;min-height:69vh;padding:8%;position:relative;overflow:hidden;border-radius:3px;background:linear-gradient(120deg,#c7f7e8,#ecfff2 58%,#d0ecff)}.glow{position:absolute;width:280px;height:280px;right:10%;top:13%;border-radius:50%;background:radial-gradient(circle at 34% 29%,#fff 0,#bbffe8 16%,#75d9cf 47%,#ad9af1 75%,transparent);box-shadow:inset -17px -20px 34px #2b7c7860,0 22px 65px #59aebb66}.hero h1{position:relative;z-index:1;font-size:clamp(48px,9vw,100px);line-height:.78;letter-spacing:-.09em;margin:0}.hero h1 i{font-style:normal;color:#487f8d}.note{position:absolute;bottom:10%;left:8%;font:9px Arial,sans-serif;letter-spacing:1px}.shop{position:absolute;right:8%;bottom:10%;padding:12px 15px;border:1px solid #ffffffb0;border-radius:3px;background:#ffffffa8;box-shadow:inset 0 1px #fff;backdrop-filter:blur(8px);font-size:10px}.foot{padding:10px 6%;font-size:9px;letter-spacing:1px}</style></head><body><nav class="nav"><b>LUMA OBJECTS</b><span>USEFUL THINGS, BEAUTIFULLY MADE</span><span>BAG (0)</span></nav><main class="hero"><div class="glow"></div><h1>Live with<br><i>lightness.</i></h1><span class="note">OBJECTS FOR A SOFTER FUTURE</span><span class="shop">Discover the collection ↗</span></main><footer class="foot">DESIGNED WITH CARE · MADE TO LAST</footer></body></html>`
+  },
+  {
+    id: "blueprint",
+    title: "Night School",
+    category: "Portfolio",
+    description: "A midnight portfolio for work that breaks the grid.",
+    preview: `<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>*{box-sizing:border-box}body{margin:0;background:#111827;color:#f1f3eb;font:13px Arial,sans-serif}.nav{display:flex;justify-content:space-between;padding:22px 7%;font-size:10px;letter-spacing:1px}.hero{min-height:76vh;padding:8vh 8%;position:relative;overflow:hidden;background-image:linear-gradient(#ffffff09 1px,transparent 1px),linear-gradient(90deg,#ffffff09 1px,transparent 1px);background-size:38px 38px}.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 70% 40%,transparent 0,transparent 19%,#111827df 68%)}.hero h1{position:relative;z-index:1;font-size:clamp(56px,12vw,126px);line-height:.76;letter-spacing:-.1em;margin:8vh 0 0}.hero h1 i{font-style:normal;color:#86e9e1}.tag{position:relative;z-index:1;display:inline-block;margin-top:25px;padding:9px 12px;border:1px solid #86e9e1a0;border-radius:30px;color:#b5eee5;font-size:9px;letter-spacing:1px}.mark{position:absolute;z-index:1;right:14%;top:27%;width:115px;height:115px;border:1px solid #86e9e1;border-radius:50%;box-shadow:0 0 50px #69e9ce48,inset 0 0 25px #69e9ce25}.mark:after{content:"";position:absolute;inset:22px;border:1px solid #c6ff9a;border-radius:50%}footer{padding:17px 7%;border-top:1px solid #ffffff22;font-size:9px;letter-spacing:1px}</style></head><body><nav class="nav"><b>NIGHT SCHOOL®</b><span>DESIGN / DIRECTION / OTHER</span><span>LET'S TALK ↗</span></nav><main class="hero"><div class="mark"></div><h1>Make<br>some<br><i>noise.</i></h1><span class="tag">INDEPENDENT CREATIVE PRACTICE</span></main><footer>SELECTED EXPERIMENTS · 2022—26</footer></body></html>`
+  },
+  {
     id: "orbit",
     title: "Orbit",
     category: "Studio",
@@ -62,6 +83,9 @@ let activeTemplate = null;
 
 function previewMarkup(template) {
   const styles = {
+    aura: { bg: "#17151f", fg: "#f4f0e9", accent: "#d7ff70", type: "IDEAS IN A NEW LIGHT", word: "Design<br>the next.", extra: "mini-prism" },
+    kinetic: { bg: "#d9f7ee", fg: "#142d32", accent: "#84e4d3", type: "OBJECTS FOR A SOFTER FUTURE", word: "Live with<br>lightness.", extra: "mini-rings" },
+    blueprint: { bg: "#111827", fg: "#f1f3eb", accent: "#86e9e1", type: "DESIGN / DIRECTION / OTHER", word: "Make some<br>noise.", extra: "mini-waves" },
     orbit: { bg: "#d9e3d3", fg: "#202720", accent: "#a6bd51", type: "STUDIO FOR TOMORROW", word: "Ideas in<br>their own orbit.", extra: "mini-orbit" },
     sunday: { bg: "#f3e8d2", fg: "#25382e", accent: "#e97252", type: "DESIGNER / ART DIRECTOR", word: "Good things<br>happen.", extra: "mini-grid-art" },
     objects: { bg: "#e8c7b5", fg: "#322b27", accent: "#758a72", type: "FURNITURE · THINGS · SMALL JOYS", word: "Keep good<br>company.", extra: "mini-poster" },
@@ -70,6 +94,9 @@ function previewMarkup(template) {
     afterhours: { bg: "#27223a", fg: "#f5efd9", accent: "#f18a68", type: "A NIGHT FOR WHAT'S NEXT", word: "Stay up for<br>ideas.", extra: "mini-side" }
   }[template.id];
   const extra = {
+    aura: '<div class="mini-prism"></div>',
+    kinetic: '<div class="mini-rings"></div>',
+    blueprint: '<div class="mini-waves"></div>',
     orbit: '<div class="mini-orbit"></div>',
     sunday: '<div class="mini-grid-art"><i></i><i></i><i></i><i></i></div>',
     objects: '<div class="mini-poster"></div>',
@@ -81,26 +108,38 @@ function previewMarkup(template) {
 }
 
 function renderTemplates() {
-  const query = searchInput.value.trim().toLowerCase();
+  const query = searchInput ? searchInput.value.trim().toLowerCase() : "";
   const filtered = templates.filter((template) => {
     const matchesCategory = activeFilter === "All" || template.category === activeFilter;
     const matchesQuery = `${template.title} ${template.category} ${template.description}`.toLowerCase().includes(query);
     return matchesCategory && matchesQuery;
   });
-  grid.innerHTML = filtered.map((template, index) => `
+  const visible = grid.dataset.mode === "featured" ? templates.slice(0, 3) : filtered;
+  grid.innerHTML = visible.map((template, index) => `
     <article class="template-card">
-      <button class="card-preview" data-template-id="${template.id}" aria-label="Preview ${template.title}" style="background:${["#d9e3d3", "#f3e8d2", "#e8c7b5", "#1e2423", "#e3ddd0", "#27223a"][templates.indexOf(template)]}">
+      <button class="card-preview" data-template-id="${template.id}" aria-label="Preview ${template.title}" style="--card-index:${index};background:${previewBackground(template.id)}">
         ${previewMarkup(template)}
       </button>
       <div class="card-meta"><span class="card-title">${template.title}</span><span class="card-category">${template.category}</span></div>
       <p class="card-description">${template.description}</p>
     </article>
   `).join("");
-  emptyState.hidden = filtered.length !== 0;
-  document.querySelector("#collection-count").textContent = String(filtered.length).padStart(2, "0");
+  if (emptyState) emptyState.hidden = visible.length !== 0;
+  const collectionCount = document.querySelector("#collection-count");
+  if (collectionCount) collectionCount.textContent = String(filtered.length).padStart(2, "0");
+}
+
+function previewBackground(id) {
+  const backgrounds = {
+    aura: "#17151f", kinetic: "#d9f7ee", blueprint: "#111827",
+    orbit: "#d9e3d3", sunday: "#f3e8d2", objects: "#e8c7b5",
+    signal: "#1e2423", fieldnotes: "#e3ddd0", afterhours: "#27223a"
+  };
+  return backgrounds[id];
 }
 
 function openPreview(template) {
+  if (!dialog || !previewFrame || !copyButton || !copyStatus) return;
   activeTemplate = template;
   document.querySelector("#dialog-title").textContent = template.title;
   document.querySelector("#dialog-description").textContent = template.description;
@@ -122,18 +161,19 @@ filterButtons.forEach((button) => {
   });
 });
 
-searchInput.addEventListener("input", renderTemplates);
-grid.addEventListener("click", (event) => {
+if (searchInput) searchInput.addEventListener("input", renderTemplates);
+if (grid) grid.addEventListener("click", (event) => {
   const card = event.target.closest("[data-template-id]");
   if (!card) return;
   const template = templates.find((item) => item.id === card.dataset.templateId);
   if (template) openPreview(template);
 });
-document.querySelector(".close-dialog").addEventListener("click", () => dialog.close());
-dialog.addEventListener("click", (event) => {
+const closeButton = document.querySelector(".close-dialog");
+if (closeButton && dialog) closeButton.addEventListener("click", () => dialog.close());
+if (dialog) dialog.addEventListener("click", (event) => {
   if (event.target === dialog) dialog.close();
 });
-copyButton.addEventListener("click", async () => {
+if (copyButton) copyButton.addEventListener("click", async () => {
   if (!activeTemplate) return;
   try {
     await navigator.clipboard.writeText(activeTemplate.preview);
@@ -144,10 +184,36 @@ copyButton.addEventListener("click", async () => {
   }
 });
 document.addEventListener("keydown", (event) => {
-  if (event.key === "/" && !dialog.open && !["INPUT", "TEXTAREA"].includes(document.activeElement.tagName)) {
+  if (searchInput && event.key === "/" && !(dialog && dialog.open) && !["INPUT", "TEXTAREA"].includes(document.activeElement.tagName)) {
     event.preventDefault();
     searchInput.focus();
   }
 });
 
-renderTemplates();
+if (grid) renderTemplates();
+
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (!reducedMotion && "IntersectionObserver" in window) {
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("is-visible");
+      observer.unobserve(entry.target);
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll(".reveal").forEach((element) => revealObserver.observe(element));
+  document.body.classList.add("motion-enabled");
+}
+
+if (!reducedMotion && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+  let pointerFrame = 0;
+  document.addEventListener("pointermove", (event) => {
+    if (pointerFrame) return;
+    pointerFrame = window.requestAnimationFrame(() => {
+      document.documentElement.style.setProperty("--pointer-x", `${event.clientX}px`);
+      document.documentElement.style.setProperty("--pointer-y", `${event.clientY}px`);
+      document.body.classList.add("has-pointer");
+      pointerFrame = 0;
+    });
+  }, { passive: true });
+}
