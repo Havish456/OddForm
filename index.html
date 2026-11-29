@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f4ef">
+    <meta name="description" content="Distinctive, open-source website templates for people building things on the web.">
+    <title>Oddform — Templates with a point of view</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="Oddform home"><span class="brand-mark">o</span> oddform<span class="wordmark-period">.</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#templates">Templates</a>
+        <a href="#about">About</a>
+      </nav>
+      <span class="github-link"><span class="github-dot" aria-hidden="true"></span> Open source <span aria-hidden="true">✳</span></span>
+    </header>
+
+    <main>
+      <section class="hero" id="about">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> THE ANTI-TEMPLATE TEMPLATE CLUB</div>
+          <h1>Good websites<br>have <span>a point of view.</span></h1>
+          <p class="hero-description">A growing collection of curious, considered website starters. Free to use, easy to remix, and never another “same-old” landing page.</p>
+          <a class="hero-cta" href="#templates">Find your starting point <span aria-hidden="true">↓</span></a>
+          <div class="hero-note"><span class="sparkle" aria-hidden="true">✳</span> Open source by nature. Yours by default.</div>
+        </div>
+        <div class="hero-art" aria-label="Abstract arrangement of template cards">
+          <div class="art-label">A LITTLE LESS<br>EXPECTED <span>↘</span></div>
+          <div class="art-card art-card-back">
+            <div class="art-back-top"><span>FIELD NOTES</span><span>NO. 08</span></div>
+            <div class="art-back-shape"></div>
+            <div class="art-back-lines"><i></i><i></i><i></i></div>
+          </div>
+          <div class="art-card art-card-front">
+            <div class="art-front-nav"><span>goodthings®</span><span>MENU&nbsp; +</span></div>
+            <div class="art-front-graphic"><span>THE<br>FUTURE<br>IS <em>ODD.</em></span><b>✳</b></div>
+            <div class="art-front-foot"><span>INDEPENDENT BY DESIGN</span><span>EST. 2025</span></div>
+          </div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <span class="art-spark art-spark-one">✳</span>
+          <span class="art-spark art-spark-two">✳</span>
+          <div class="art-sticker">NO<br>DEFAULTS</div>
+        </div>
+        <div class="hero-index"><span>01 — 06</span><span>SCROLL TO EXPLORE</span><span>✳</span></div>
+      </section>
+
+      <section class="gallery-section" id="templates">
+        <div class="section-top">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> THE COLLECTION <span class="collection-count" id="collection-count">06</span></div>
+            <h2>Start somewhere<br><span>interesting.</span></h2>
+          </div>
+          <p class="section-intro">Little sparks for your next big thing. Pick a vibe, peek inside, and make it your own.</p>
+        </div>
+        <div class="gallery-controls">
+          <div class="filter-list" role="group" aria-label="Filter templates">
+            <button class="filter-button is-active" data-filter="All" aria-pressed="true">All <span>06</span></button>
+            <button class="filter-button" data-filter="Portfolio" aria-pressed="false">Portfolio</button>
+            <button class="filter-button" data-filter="Studio" aria-pressed="false">Studio</button>
+            <button class="filter-button" data-filter="Commerce" aria-pressed="false">Commerce</button>
+            <button class="filter-button" data-filter="Editorial" aria-pressed="false">Editorial</button>
+          </div>
+          <label class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="template-search" type="search" placeholder="Find your vibe..." autocomplete="off">
+            <kbd>/</kbd>
+          </label>
+        </div>
+        <div class="template-grid" id="template-grid" aria-live="polite"></div>
+        <p class="empty-state" id="empty-state" hidden>No templates found. Try a different search or filter.</p>
+        <div class="gallery-foot"><span>THOUGHTFULLY MADE. READY TO REMAKE.</span><span>MORE ODD THINGS COMING SOON <b>↗</b></span></div>
+      </section>
+
+      <section class="join-section">
+        <div class="join-mark">✳</div>
+        <div><div class="eyebrow">YOUR NEXT TAB, SORTED</div><h2>Make something<br><span>worth looking at.</span></h2></div>
+        <a href="#templates" class="join-cta">Browse the collection <span aria-hidden="true">↗</span></a>
+        <div class="join-decoration" aria-hidden="true">ODD<br>IS GOOD</div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="wordmark" href="#"><span class="brand-mark">o</span> oddform<span class="wordmark-period">.</span></a>
+      <span>A tiny corner of the internet for big ideas.</span>
+      <span>MADE FOR THE WEB <b>✳</b> 2025</span>
+    </footer>
+
+    <dialog class="preview-dialog" id="preview-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-header">
+        <div><span class="dialog-kicker">TEMPLATE PREVIEW</span><h2 id="dialog-title"></h2></div>
+        <button class="icon-button close-dialog" aria-label="Close preview">×</button>
+      </div>
+      <div class="preview-frame-wrap"><iframe id="preview-frame" title="Template live preview" sandbox=""></iframe></div>
+      <div class="dialog-footer">
+        <p id="dialog-description"></p>
+        <button class="copy-button" id="copy-button"><span aria-hidden="true">⎘</span> Copy HTML</button>
+      </div>
+      <p class="copy-status" id="copy-status" aria-live="polite"></p>
+    </dialog>
+  </body>
+</html>
