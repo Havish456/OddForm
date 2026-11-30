@@ -18,7 +18,7 @@
       <a class="wordmark" href="index.html" aria-label="Oddform home"><span class="brand-mark">o</span> oddform<span class="wordmark-period">.</span></a>
       <nav class="main-nav" aria-label="Main navigation">
         <a href="index.html">Home</a>
-        <a href="templates.html">Templates <span class="nav-count">09</span></a>
+        <a href="templates.html">Templates <span class="nav-count">10</span></a>
         <a class="is-current" href="components.html" aria-current="page">Components</a>
         <a href="about.html">About</a>
       </nav>
@@ -42,8 +42,8 @@
 
       <section class="component-index" aria-label="Component family index">
         <div class="component-index-heading">
-          <div class="eyebrow"><span class="eyebrow-line"></span> INDIVIDUAL FEATURES</div>
-          <p>Six useful parts, each with its own behavior.</p>
+          <div class="eyebrow"><span class="eyebrow-line"></span> WEBSITE INGREDIENTS</div>
+          <p>The pieces that help people find their way, understand your story, and take action.</p>
         </div>
         <nav class="component-index-list" aria-label="Jump to a component">
           <a href="#demo-actions"><span>01</span><b>Actions</b><i>↗</i></a>
@@ -55,10 +55,27 @@
         </nav>
       </section>
 
+      <section class="website-map" aria-labelledby="website-map-title">
+        <div class="website-map-heading">
+          <div class="eyebrow"><span class="eyebrow-line"></span> A QUICK FIELD GUIDE</div>
+          <h2 id="website-map-title">What makes<br>a <span>website work?</span></h2>
+        </div>
+        <ul class="website-map-list">
+          <li><b>01</b><span><strong>Navigation</strong><small>Header, menu, breadcrumbs, search</small></span></li>
+          <li><b>02</b><span><strong>First impression</strong><small>Hero, headline, value, primary action</small></span></li>
+          <li><b>03</b><span><strong>Content</strong><small>Sections, cards, media, testimonials</small></span></li>
+          <li><b>04</b><span><strong>Interaction</strong><small>Buttons, links, forms, filters, controls</small></span></li>
+          <li><b>05</b><span><strong>Wayfinding</strong><small>Tabs, accordions, dialogs, pagination</small></span></li>
+          <li><b>06</b><span><strong>Feedback</strong><small>Loading, success, warnings, empty states</small></span></li>
+          <li><b>07</b><span><strong>Trust & conversion</strong><small>Proof, pricing, signup, contact</small></span></li>
+          <li><b>08</b><span><strong>Sign-off</strong><small>Footer, legal, social, next steps</small></span></li>
+        </ul>
+      </section>
+
       <section class="component-playground" id="component-playground">
         <div class="component-section-heading reveal">
-          <div><div class="eyebrow"><span class="eyebrow-line"></span> THE INDIVIDUALS <span class="collection-count">01 — 06</span></div><h2>Try each part.<br><span>Keep what works.</span></h2></div>
-          <p>Real interface behavior, isolated so you can study it. Swap the palette, press the controls, open the details.</p>
+          <div><div class="eyebrow"><span class="eyebrow-line"></span> THE COMPONENT LAB <span class="collection-count">30 RECIPES</span></div><h2>Five ways to make<br><span>every piece your own.</span></h2></div>
+          <p>Six everyday component families, five original treatments each. Swap the palette, try the controls, and keep the pieces that fit.</p>
         </div>
 
         <div class="component-stage" data-palette="lime">
@@ -74,18 +91,26 @@
 
           <div class="component-grid">
             <section class="component-card demo-buttons" id="demo-actions">
-              <div class="component-card-heading"><span class="component-label">01 / ACTIONS</span><span>Buttons</span></div>
+              <div class="component-card-heading"><span class="component-label">01 / ACTIONS</span><span>Five button recipes</span></div>
               <div class="button-samples">
-                <button type="button" class="button button-primary">Get started <span aria-hidden="true">↗</span></button>
-                <button type="button" class="button button-glass">See how it works <span aria-hidden="true">→</span></button>
-                <button type="button" class="icon-demo" aria-label="Add to favorites" aria-pressed="false">✳</button>
+                <button type="button" class="button button-primary action-demo" aria-pressed="false">01 / Launch <span aria-hidden="true">↗</span></button>
+                <button type="button" class="button button-glass action-demo" aria-pressed="false">02 / Glass <span aria-hidden="true">→</span></button>
+                <button type="button" class="button action-outline action-demo" aria-pressed="false">03 / Outline <span aria-hidden="true">↗</span></button>
+                <button type="button" class="button action-pill action-demo" aria-pressed="false">04 / Capsule <span aria-hidden="true">✳</span></button>
+                <button type="button" class="icon-demo action-demo" aria-label="Add to favorites" aria-pressed="false">05</button>
               </div>
-              <p>Clear hierarchy, tactile edges, a little reflected light.</p>
+              <p>High signal, quiet confidence, outlined, orbital, or icon-only.</p>
             </section>
 
             <section class="component-card demo-controls" id="demo-input">
-              <div class="component-card-heading"><span class="component-label">02 / INPUT</span><span>Fields & filters</span></div>
-              <label class="demo-field"><span>Your email</span><input type="email" placeholder="you@somewhere.com"></label>
+              <div class="component-card-heading"><span class="component-label">02 / FIELDS</span><span>Five input recipes</span></div>
+              <div class="field-recipes">
+                <label class="demo-field"><span>01 / Email</span><input type="email" placeholder="you@somewhere.com"></label>
+                <label class="demo-field field-search"><span>02 / Search</span><input type="search" placeholder="Find a little wonder..."></label>
+                <label class="demo-field"><span>03 / Select</span><select><option>Choose a direction</option><option>Bright & bold</option><option>Soft & strange</option></select></label>
+                <label class="demo-field"><span>04 / Message</span><textarea rows="2" placeholder="Tell us what you're imagining..."></textarea></label>
+                <label class="demo-field"><span>05 / Passcode</span><input class="field-code" type="text" inputmode="numeric" maxlength="6" placeholder="· · · · · ·" aria-label="Six digit passcode"></label>
+              </div>
               <div class="demo-filter-row" role="group" aria-label="Example filter options">
                 <button type="button" class="demo-chip is-selected" aria-pressed="true">All work</button>
                 <button type="button" class="demo-chip" aria-pressed="false">Selected</button>
@@ -94,34 +119,60 @@
             </section>
 
             <section class="component-card demo-project" id="demo-content">
-              <div class="component-card-heading"><span class="component-label">03 / CONTENT</span><span>Feature card</span></div>
-              <div class="sample-project-art"><div class="sample-project-orb"></div><span>FORM<br>FOLLOWS<br>FEELING.</span><i>FIELD STUDY № 08</i></div>
-              <div class="sample-project-meta"><div><span class="component-label">DIGITAL / 2026</span><h3>Soft Focus</h3></div><button type="button" class="round-arrow" aria-label="View Soft Focus project">↗</button></div>
+              <div class="component-card-heading"><span class="component-label">03 / CARDS</span><span>Five content recipes</span></div>
+              <div class="card-recipes">
+                <article class="sample-card sample-card-poster"><span>01 / FEATURE</span><b>Form<br>follows<br>feeling.</b><small>FIELD STUDY № 08</small></article>
+                <article class="sample-card sample-card-orbit"><span>02 / PROJECT</span><i aria-hidden="true">✳</i><b>Soft Focus</b><small>Digital / 2026</small></article>
+                <article class="sample-card sample-card-editorial"><span>03 / EDITORIAL</span><b>Notes from<br>the in-between.</b><small>5 MIN READ ↗</small></article>
+                <article class="sample-card sample-card-stat"><span>04 / METRIC</span><b>+38%</b><small>More room for good ideas</small></article>
+                <article class="sample-card sample-card-event"><span>05 / EVENT</span><b>Stay up<br>for ideas.</b><small>OCT 18 · BROOKLYN</small></article>
+              </div>
             </section>
 
             <section class="component-card demo-toggles" id="demo-preferences">
-              <div class="component-card-heading"><span class="component-label">04 / PREFERENCES</span><span>Switches</span></div>
-              <button type="button" class="setting-row" aria-pressed="true"><span><b>Reduce the noise</b><small>Keep the interface calm and focused.</small></span><i class="toggle-switch"><b></b></i></button>
-              <button type="button" class="setting-row" aria-pressed="false"><span><b>Little surprises</b><small>Turn on the details that move.</small></span><i class="toggle-switch"><b></b></i></button>
-              <p class="setting-status" id="setting-status" aria-live="polite">Reduce the noise is on. Little surprises is off.</p>
+              <div class="component-card-heading"><span class="component-label">04 / SWITCHES</span><span>Five preference recipes</span></div>
+              <button type="button" class="setting-row" aria-pressed="true"><span><b>01 / Reduce the noise</b><small>Keep the interface calm and focused.</small></span><i class="toggle-switch"><b></b></i></button>
+              <button type="button" class="setting-row" aria-pressed="false"><span><b>02 / Little surprises</b><small>Turn on the details that move.</small></span><i class="toggle-switch"><b></b></i></button>
+              <button type="button" class="setting-row" aria-pressed="true"><span><b>03 / Open to everyone</b><small>Make access the default.</small></span><i class="toggle-switch"><b></b></i></button>
+              <button type="button" class="setting-row" aria-pressed="false"><span><b>04 / Weekly dispatch</b><small>One good email, now and then.</small></span><i class="toggle-switch"><b></b></i></button>
+              <button type="button" class="setting-row" aria-pressed="true"><span><b>05 / Save my place</b><small>Pick up right where I left off.</small></span><i class="toggle-switch"><b></b></i></button>
+              <p class="setting-status" id="setting-status" aria-live="polite">Reduce the noise is on. Little surprises is off. Open to everyone is on. Weekly dispatch is off. Save my place is on.</p>
             </section>
 
             <section class="component-card demo-feedback" id="demo-feedback">
-              <div class="component-card-heading"><span class="component-label">05 / FEEDBACK</span><span>Toast message</span></div>
-              <div class="toast-demo"><span class="toast-symbol">✓</span><span><b>That worked nicely.</b><small>Your changes are right where you left them.</small></span><button type="button" aria-label="Dismiss message">×</button></div>
+              <div class="component-card-heading"><span class="component-label">05 / FEEDBACK</span><span>Five status recipes</span></div>
+              <div class="feedback-recipes">
+                <div class="toast-demo feedback-success"><span class="toast-symbol">✓</span><span><b>01 / All set.</b><small>Your changes are right where you left them.</small></span><button type="button" aria-label="Dismiss success message">×</button></div>
+                <div class="toast-demo feedback-info"><span class="toast-symbol">i</span><span><b>02 / Just so you know</b><small>Your draft is saved locally.</small></span><button type="button" aria-label="Dismiss information message">×</button></div>
+                <div class="toast-demo feedback-warning"><span class="toast-symbol">!</span><span><b>03 / One small thing</b><small>Add a title before you continue.</small></span><button type="button" aria-label="Dismiss warning message">×</button></div>
+                <div class="toast-demo feedback-error"><span class="toast-symbol">×</span><span><b>04 / That didn't land</b><small>Check your connection and try again.</small></span><button type="button" aria-label="Dismiss error message">×</button></div>
+                <div class="toast-demo feedback-loading"><span class="toast-symbol">···</span><span><b>05 / Making it happen</b><small>Your little universe is coming together.</small></span><button type="button" aria-label="Dismiss loading message">×</button></div>
+              </div>
               <button type="button" class="trigger-toast" id="trigger-toast">Show a toast <span>↗</span></button>
               <p class="toast-status" id="toast-status" aria-live="polite"></p>
             </section>
 
             <section class="component-card demo-disclosure" id="demo-details">
-              <div class="component-card-heading"><span class="component-label">06 / DETAILS</span><span>Disclosure</span></div>
+              <div class="component-card-heading"><span class="component-label">06 / DETAILS</span><span>Five disclosure recipes</span></div>
               <details class="demo-details">
-                <summary>What makes a component useful?<span>+</span></summary>
+                <summary>01 / The simple answer<span>+</span></summary>
                 <p>A clear job, sensible defaults, and enough room for the next person to make it their own. That's the whole brief.</p>
               </details>
               <details class="demo-details">
-                <summary>Can I remix these styles?<span>+</span></summary>
+                <summary>02 / Remix permission<span>+</span></summary>
                 <p>Please do. Change the palette, swap the type, and make the interactions fit your project.</p>
+              </details>
+              <details class="demo-details">
+                <summary>03 / The tiny footnote<span>+</span></summary>
+                <p>Small details have a habit of making the whole thing feel considered.</p>
+              </details>
+              <details class="demo-details">
+                <summary>04 / A little more context<span>+</span></summary>
+                <p>Use a disclosure when the extra information is useful, but not useful to everyone right away.</p>
+              </details>
+              <details class="demo-details">
+                <summary>05 / The plot twist<span>+</span></summary>
+                <p>Sometimes the answer is simply: make it yours, then see what happens.</p>
               </details>
             </section>
           </div>

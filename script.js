@@ -67,6 +67,13 @@ const templates = [
     description: "A late-night landing page for a big little event.",
     style: "afterhours",
     preview: `<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>*{box-sizing:border-box}body{margin:0;background:#27223a;color:#f5efd9;font:12px Arial,sans-serif}.nav{padding:22px 7%;display:flex;justify-content:space-between;font:9px Arial,sans-serif;letter-spacing:1px}.hero{min-height:73vh;padding:7vh 8%;position:relative;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(ellipse at 75% 45%,#63446e 0,#27223a 48%)}.hero h1{font-size:clamp(58px,12vw,130px);letter-spacing:-.09em;line-height:.76;margin:0;position:relative;z-index:1}.hero h1 span{color:#f18a68}.date{font:10px Arial,sans-serif;letter-spacing:2px;margin:27px 0}.button{width:max-content;padding:12px 16px;background:#d9ef72;color:#27223a;font-size:10px}.moon{position:absolute;width:115px;height:115px;border:1px solid #efb778;border-radius:50%;right:15%;top:23%;box-shadow:0 0 80px #ec947d55}footer{padding:17px 7%;border-top:1px solid #514762;font-size:9px;letter-spacing:1px}</style></head><body><nav class="nav"><b>AFTER HOURS ✳</b><span>A NIGHT FOR WHAT'S NEXT</span><span>OCT 18 — 19</span></nav><main class="hero"><div class="moon"></div><h1>Stay<br>up for<br><span>ideas.</span></h1><p class="date">BROOKLYN · 8PM TILL LATE</p><span class="button">Save your spot ↗</span></main><footer>GOOD PEOPLE. STRANGE IDEAS. LOUD MUSIC.</footer></body></html>`
+  },
+  {
+    id: "matter",
+    title: "Matter Study",
+    category: "Experimental",
+    description: "A touchable little universe with its own gravity.",
+    preview: `<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>*{box-sizing:border-box}html,body{width:100%;height:100%;margin:0}body{overflow:hidden;background:#101018;color:#f5f2fb;font:13px Arial,sans-serif}main{position:relative;width:100%;height:100%;min-height:420px;overflow:hidden;background:radial-gradient(ellipse at 67% 46%,#30254b 0,transparent 46%),#101018}canvas{position:absolute;inset:0;width:100%;height:100%}.nav,footer{position:absolute;z-index:2;right:6%;left:6%;display:flex;justify-content:space-between;font:9px Arial,sans-serif;letter-spacing:1px}.nav{top:24px}.nav b{color:#d7ff70}footer{bottom:22px;color:#a6a2b3}.copy{position:absolute;z-index:1;top:50%;left:11%;width:min(510px,76%);transform:translateY(-50%);pointer-events:none}.label{color:#d7ff70;font:9px monospace;letter-spacing:2px}.copy h1{margin:20px 0;font-size:clamp(52px,10vw,112px);line-height:.82;letter-spacing:-.09em}.copy h1 em{color:#b89cff;font-style:normal}.copy p{max-width:320px;color:#c0bdca;font-size:12px;line-height:1.75}.controls{display:flex;gap:8px;margin-top:24px;pointer-events:auto}.controls button{padding:11px 14px;border:1px solid #ffffff3b;border-radius:3px;background:#ffffff12;color:#f5f2fb;cursor:pointer;font:10px Arial,sans-serif;backdrop-filter:blur(8px)}.controls button:hover{border-color:#d7ff70}.controls b{color:#d7ff70}.hint{margin-top:17px;color:#858191;font:8px monospace;letter-spacing:.08em}@media(max-width:600px){.copy{left:7%;width:86%}.copy h1{font-size:clamp(48px,13vw,74px)}.nav,footer{right:7%;left:7%;font-size:7px}.controls button{padding:10px}}</style></head><body><main><canvas aria-hidden="true"></canvas><nav class="nav"><b>MATTER / STUDY</b><span>INTERACTIVE PHYSICS No. 010</span><span>MOVE · TAP · PLAY</span></nav><section class="copy"><div class="label">A SMALL UNIVERSE, IN MOTION</div><h1>Everything<br>is <em>in motion.</em></h1><p>Give the shapes a nudge. They follow your cursor, find each other, and settle into their own little orbit.</p><div class="controls"><button type="button" id="gravity">Gravity <b>ON</b></button><button type="button" id="reset">Reset field ↺</button></div><div class="hint">MOVE TO ATTRACT · CLICK TO ADD MATTER</div></section><footer><span>MATTER IS NEVER REALLY STILL</span><span>ODDFORM EXPERIMENTS · 010</span></footer></main><script>(()=>{const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d'),colors=['#d7ff70','#a78bfa','#72e6dd','#ff8a75','#f4f3f8'];let width=0,height=0,gravity=true,pointer=null,balls=[],frame=0;const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;function resize(){const rect=canvas.getBoundingClientRect(),ratio=Math.min(devicePixelRatio||1,2);width=rect.width;height=rect.height;canvas.width=width*ratio;canvas.height=height*ratio;ctx.setTransform(ratio,0,0,ratio,0,0)}function addBall(x,y,vx=(Math.random()-.5)*2,vy=(Math.random()-.5)*2){const r=8+Math.random()*18;balls.push({x,y,vx,vy,r,color:colors[Math.floor(Math.random()*colors.length)]})}function reset(){balls=[];for(let i=0;i<31;i++)addBall(width*(.48+Math.random()*.46),height*(.18+Math.random()*.65))}function draw(){ctx.clearRect(0,0,width,height);for(let i=0;i<balls.length;i++){const a=balls[i];if(!reduced){a.vy+=gravity ? 0.035 : 0;a.vx*=.998;a.vy*=.998;if(pointer){const dx=pointer.x-a.x,dy=pointer.y-a.y,d=Math.hypot(dx,dy);if(d<150&&d>0){const force=(1-d/150)*.055;a.vx+=dx/d*force;a.vy+=dy/d*force}}a.x+=a.vx;a.y+=a.vy;if(a.x<a.r||a.x>width-a.r)a.vx*=-.86;if(a.y<a.r||a.y>height-a.r)a.vy*=-.84;a.x=Math.max(a.r,Math.min(width-a.r,a.x));a.y=Math.max(a.r,Math.min(height-a.r,a.y));for(let j=i+1;j<balls.length;j++){const b=balls[j],dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy),min=a.r+b.r;if(d>0&&d<min){const nx=dx/d,ny=dy/d,overlap=(min-d)/2;a.x-=nx*overlap;a.y-=ny*overlap;b.x+=nx*overlap;b.y+=ny*overlap;const impulse=(a.vx-b.vx)*nx+(a.vy-b.vy)*ny;if(impulse>0){a.vx-=impulse*nx;b.vx+=impulse*nx;a.vy-=impulse*ny;b.vy+=impulse*ny}}}}ctx.beginPath();ctx.arc(a.x,a.y,a.r,0,Math.PI*2);ctx.fillStyle=a.color;ctx.globalAlpha=.78;ctx.fill();ctx.globalAlpha=1;ctx.beginPath();ctx.arc(a.x-a.r*.3,a.y-a.r*.35,a.r*.2,0,Math.PI*2);ctx.fillStyle='#ffffffaa';ctx.fill()}if(!reduced)frame=requestAnimationFrame(draw)}resize();reset();draw();addEventListener('resize',()=>{resize();balls.forEach(b=>{b.x=Math.min(b.x,width-b.r);b.y=Math.min(b.y,height-b.r)});if(reduced)draw()});addEventListener('pointermove',e=>{pointer={x:e.clientX,y:e.clientY}});addEventListener('pointerleave',()=>pointer=null);addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;for(let i=0;i<3;i++)addBall(e.clientX,e.clientY,(Math.random()-.5)*5,(Math.random()-.5)*5);if(reduced)draw()});document.querySelector('#gravity').addEventListener('click',e=>{gravity=!gravity;e.currentTarget.innerHTML='Gravity <b>'+(gravity?'ON':'OFF')+'</b>'});document.querySelector('#reset').addEventListener('click',()=>{reset();if(reduced)draw()});})();</script></body></html>`
   }
 ];
 
@@ -91,7 +98,8 @@ function previewMarkup(template) {
     objects: { bg: "#e8c7b5", fg: "#322b27", accent: "#758a72", type: "FURNITURE · THINGS · SMALL JOYS", word: "Keep good<br>company.", extra: "mini-poster" },
     signal: { bg: "#1e2423", fg: "#e8e8d9", accent: "#a6c45e", type: "STRATEGY × SYSTEMS × SIGNAL", word: "Make room<br>for signal.", extra: "mini-bars" },
     fieldnotes: { bg: "#e3ddd0", fg: "#292b24", accent: "#59634c", type: "A JOURNAL FOR NOTICING", word: "Small things,<br>closely.", extra: "mini-stamp" },
-    afterhours: { bg: "#27223a", fg: "#f5efd9", accent: "#f18a68", type: "A NIGHT FOR WHAT'S NEXT", word: "Stay up for<br>ideas.", extra: "mini-side" }
+    afterhours: { bg: "#27223a", fg: "#f5efd9", accent: "#f18a68", type: "A NIGHT FOR WHAT'S NEXT", word: "Stay up for<br>ideas.", extra: "mini-side" },
+    matter: { bg: "#101018", fg: "#f5f2fb", accent: "#d7ff70", type: "A SMALL UNIVERSE, IN MOTION", word: "Everything<br>is in motion.", extra: "mini-matter" }
   }[template.id];
   const extra = {
     aura: '<div class="mini-prism"></div>',
@@ -102,7 +110,8 @@ function previewMarkup(template) {
     objects: '<div class="mini-poster"></div>',
     signal: '<div class="mini-bars"><i></i><i></i><i></i><i></i><i></i></div>',
     fieldnotes: '<div class="mini-stamp">ISSUE 08<br>SPRING</div>',
-    afterhours: '<div class="mini-side"></div>'
+    afterhours: '<div class="mini-side"></div>',
+    matter: '<div class="mini-matter"><i></i><i></i><i></i><i></i><i></i></div>'
   }[template.id];
   return `<div class="mini" style="background:${styles.bg};color:${styles.fg}"><div class="mini-top"><span>${template.title.toUpperCase()}</span><span>${styles.type}</span></div>${extra}<div class="mini-center"><div class="mini-heading">${styles.word}</div><div class="mini-sub">${template.description}</div><span class="mini-link" style="background:${styles.accent};color:${styles.fg}">EXPLORE ↗</span></div><div class="mini-bottom"><span>MADE WITH A POINT OF VIEW</span><span>2025</span></div></div>`;
 }
@@ -133,9 +142,93 @@ function previewBackground(id) {
   const backgrounds = {
     aura: "#17151f", kinetic: "#d9f7ee", blueprint: "#111827",
     orbit: "#d9e3d3", sunday: "#f3e8d2", objects: "#e8c7b5",
-    signal: "#1e2423", fieldnotes: "#e3ddd0", afterhours: "#27223a"
+    signal: "#1e2423", fieldnotes: "#e3ddd0", afterhours: "#27223a", matter: "#101018"
   };
   return backgrounds[id];
+}
+
+function previewPhysicsRuntime() {
+  const nodes = [...document.querySelectorAll(".orb,.glow,.mark,.sun,.shape,.bars i,.stamp,.moon")];
+  if (!nodes.length) {
+    const object = document.createElement("div");
+    object.className = "physics-object";
+    object.setAttribute("aria-hidden", "true");
+    document.body.append(object);
+    nodes.push(object);
+  }
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const hint = document.createElement("div");
+  hint.className = "physics-hint";
+  hint.textContent = reducedMotion ? "REDUCED MOTION ENABLED" : "MOVE TO DISTURB · CLICK TO PULSE";
+  document.body.append(hint);
+
+  if (reducedMotion) return;
+  const bodies = nodes.map((element) => {
+    const rect = element.getBoundingClientRect();
+    element.style.translate = "0px 0px";
+    element.style.willChange = "translate";
+    return {
+      element,
+      homeX: rect.left + rect.width / 2,
+      homeY: rect.top + rect.height / 2,
+      x: 0,
+      y: 0,
+      vx: 0,
+      vy: 0
+    };
+  });
+  let pointer = null;
+  let frame = 0;
+  const animate = () => {
+    bodies.forEach((body) => {
+      let forceX = -body.x * 0.035;
+      let forceY = -body.y * 0.035;
+      if (pointer) {
+        const dx = body.homeX + body.x - pointer.x;
+        const dy = body.homeY + body.y - pointer.y;
+        const distance = Math.hypot(dx, dy);
+        if (distance < 170 && distance > 0) {
+          const force = (1 - distance / 170) * 0.75;
+          forceX += dx / distance * force;
+          forceY += dy / distance * force;
+        }
+      }
+      body.vx = (body.vx + forceX) * 0.91;
+      body.vy = (body.vy + forceY) * 0.91;
+      body.x = Math.max(-35, Math.min(35, body.x + body.vx));
+      body.y = Math.max(-35, Math.min(35, body.y + body.vy));
+      body.element.style.translate = `${body.x.toFixed(2)}px ${body.y.toFixed(2)}px`;
+    });
+    frame = window.requestAnimationFrame(animate);
+  };
+  const applyImpulse = (body, x, y, radius, strength) => {
+    const dx = body.homeX + body.x - x;
+    const dy = body.homeY + body.y - y;
+    const distance = Math.hypot(dx, dy);
+    if (distance === 0 || distance >= radius) return;
+    const impulse = (1 - distance / radius) * strength;
+    body.vx += dx / distance * impulse;
+    body.vy += dy / distance * impulse;
+    body.x = Math.max(-35, Math.min(35, body.x + dx / distance * impulse));
+    body.y = Math.max(-35, Math.min(35, body.y + dy / distance * impulse));
+    body.element.style.translate = `${body.x.toFixed(2)}px ${body.y.toFixed(2)}px`;
+  };
+  window.addEventListener("pointermove", (event) => {
+    pointer = { x: event.clientX, y: event.clientY };
+    bodies.forEach((body) => applyImpulse(body, pointer.x, pointer.y, 170, 3));
+  }, { passive: true });
+  window.addEventListener("pointerleave", () => { pointer = null; });
+  window.addEventListener("pointerdown", (event) => {
+    bodies.forEach((body) => applyImpulse(body, event.clientX, event.clientY, 240, 12));
+  });
+  animate();
+  window.addEventListener("pagehide", () => window.cancelAnimationFrame(frame), { once: true });
+}
+
+function interactivePreview(template) {
+  if (template.id === "matter") return template.preview;
+  const runtime = `<style>.physics-hint{position:fixed;z-index:9999;right:14px;bottom:14px;padding:8px 10px;border:1px solid #ffffff38;border-radius:3px;background:#111119b8;color:#f4f3f8;font:8px monospace;letter-spacing:.06em;backdrop-filter:blur(8px);pointer-events:none}.physics-object{position:fixed;z-index:0;top:28%;right:15%;width:112px;height:112px;border:1px solid #a78bfa70;border-radius:50%;background:radial-gradient(circle at 32% 28%,#d7ff7038,#a78bfa1e 58%,transparent 76%);box-shadow:inset 0 0 30px #a78bfa20,0 0 35px #d7ff7020;pointer-events:none}</style><script>(${previewPhysicsRuntime.toString()})();<\/script>`;
+  return template.preview.replace("</body>", `${runtime}</body>`);
 }
 
 function openPreview(template) {
@@ -143,10 +236,222 @@ function openPreview(template) {
   activeTemplate = template;
   document.querySelector("#dialog-title").textContent = template.title;
   document.querySelector("#dialog-description").textContent = template.description;
-  previewFrame.srcdoc = template.preview;
+  previewFrame.srcdoc = interactivePreview(template);
   copyStatus.textContent = "";
   copyButton.innerHTML = '<span aria-hidden="true">⎘</span> Copy HTML';
   dialog.showModal();
+}
+
+function formatCopiedHTML(markup) {
+  const parsed = new DOMParser().parseFromString(markup, "text/html");
+  const voidTags = new Set(["area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"]);
+  const blockTags = new Set(["article", "aside", "blockquote", "body", "canvas", "dd", "details", "div", "dl", "dt", "fieldset", "figcaption", "figure", "footer", "form", "h1", "h2", "h3", "h4", "h5", "h6", "head", "header", "html", "li", "link", "main", "meta", "nav", "ol", "p", "section", "script", "style", "summary", "table", "tbody", "td", "tfoot", "th", "thead", "title", "tr", "ul"]);
+  const indent = (depth) => "  ".repeat(depth);
+  const escapeText = (text) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const escapeAttribute = (value) => escapeText(value).replace(/"/g, "&quot;");
+
+  function formatStylesheet(source, depth) {
+    const lines = [];
+    let buffer = "";
+    let level = 0;
+    let quote = "";
+    let escaped = false;
+    let comment = false;
+    let parentheses = 0;
+    const push = () => {
+      if (buffer.trim()) lines.push(`${indent(depth + level)}${buffer.trim()}`);
+      buffer = "";
+    };
+
+    for (let index = 0; index < source.length; index += 1) {
+      const character = source[index];
+      const next = source[index + 1];
+      if (comment) {
+        buffer += character;
+        if (character === "*" && next === "/") {
+          buffer += next;
+          index += 1;
+          comment = false;
+        }
+        continue;
+      }
+      if (quote) {
+        buffer += character;
+        if (escaped) escaped = false;
+        else if (character === "\\") escaped = true;
+        else if (character === quote) quote = "";
+        continue;
+      }
+      if (character === "/" && next === "*") {
+        buffer += "/*";
+        index += 1;
+        comment = true;
+      } else if (character === "'" || character === '"') {
+        quote = character;
+        buffer += character;
+      } else if (character === "(") {
+        parentheses += 1;
+        buffer += character;
+      } else if (character === ")") {
+        parentheses = Math.max(0, parentheses - 1);
+        buffer += character;
+      } else if (character === "{" && parentheses === 0) {
+        buffer += " {";
+        push();
+        level += 1;
+      } else if (character === "}" && parentheses === 0) {
+        push();
+        level = Math.max(0, level - 1);
+        lines.push(`${indent(depth + level)}}`);
+      } else if (character === ";" && parentheses === 0) {
+        buffer += character;
+        push();
+      } else {
+        buffer += character;
+      }
+    }
+    push();
+    return lines.join("\n");
+  }
+
+  function formatScript(source, depth) {
+    let output = "";
+    let level = 0;
+    let parentheses = 0;
+    let brackets = 0;
+    let quote = "";
+    let escaped = false;
+    let lineComment = false;
+    let blockComment = false;
+    const write = (value) => {
+      if (output.endsWith("\n")) output += indent(depth + level);
+      output += value;
+    };
+    const newline = () => {
+      output = output.replace(/[ \t]+$/g, "");
+      if (output && !output.endsWith("\n")) output += "\n";
+    };
+
+    for (let index = 0; index < source.length; index += 1) {
+      const character = source[index];
+      const next = source[index + 1];
+      if (lineComment) {
+        write(character);
+        if (character === "\n") lineComment = false;
+        continue;
+      }
+      if (blockComment) {
+        write(character);
+        if (character === "*" && next === "/") {
+          write(next);
+          index += 1;
+          blockComment = false;
+        }
+        continue;
+      }
+      if (quote) {
+        write(character);
+        if (escaped) escaped = false;
+        else if (character === "\\") escaped = true;
+        else if (character === quote) quote = "";
+        continue;
+      }
+      if (character === "/" && next === "/") {
+        write("//");
+        index += 1;
+        lineComment = true;
+      } else if (character === "/" && next === "*") {
+        write("/*");
+        index += 1;
+        blockComment = true;
+      } else if (character === "'" || character === '"' || character === "`") {
+        quote = character;
+        write(character);
+      } else if (character === "(") {
+        parentheses += 1;
+        write(character);
+      } else if (character === ")") {
+        parentheses = Math.max(0, parentheses - 1);
+        write(character);
+      } else if (character === "[") {
+        brackets += 1;
+        write(character);
+      } else if (character === "]") {
+        brackets = Math.max(0, brackets - 1);
+        write(character);
+      } else if (character === "{") {
+        write(" {");
+        newline();
+        level += 1;
+      } else if (character === "}") {
+        newline();
+        level = Math.max(0, level - 1);
+        write("}");
+        newline();
+      } else if (character === ";" && parentheses === 0) {
+        write(";");
+        newline();
+      } else if (character === "\n" || character === "\r" || character === "\t" || character === " ") {
+        if (output && !output.endsWith("\n") && !output.endsWith(" ")) write(" ");
+      } else {
+        write(character);
+      }
+    }
+    return output.trim();
+  }
+
+  function renderInline(node, depth) {
+    if (node.nodeType === Node.TEXT_NODE) return escapeText(node.nodeValue);
+    if (node.nodeType === Node.COMMENT_NODE) return `<!--${node.nodeValue}-->`;
+    if (node.nodeType !== Node.ELEMENT_NODE) return "";
+    return renderElement(node, depth, true);
+  }
+
+  function renderChildren(element, depth) {
+    const lines = [];
+    let inlineContent = "";
+    const flushInline = () => {
+      if (inlineContent.trim()) lines.push(`${indent(depth)}${inlineContent.trim()}`);
+      inlineContent = "";
+    };
+
+    [...element.childNodes].forEach((child) => {
+      if (child.nodeType === Node.ELEMENT_NODE && blockTags.has(child.tagName.toLowerCase())) {
+        flushInline();
+        lines.push(renderElement(child, depth, false));
+      } else if (child.nodeType === Node.TEXT_NODE && !child.nodeValue.trim()) {
+        if (inlineContent) inlineContent += child.nodeValue;
+      } else {
+        inlineContent += renderInline(child, depth);
+      }
+    });
+    flushInline();
+    return lines.join("\n");
+  }
+
+  function renderElement(element, depth, inline) {
+    const tag = element.tagName.toLowerCase();
+    const attributes = [...element.attributes]
+      .map((attribute) => ` ${attribute.name}="${escapeAttribute(attribute.value)}"`)
+      .join("");
+    const opening = `<${tag}${attributes}>`;
+    if (voidTags.has(tag)) return opening;
+    if (tag === "style" || tag === "script") {
+      const contents = tag === "style"
+        ? formatStylesheet(element.textContent, depth + 1)
+        : formatScript(element.textContent, depth + 1);
+      return `${indent(depth)}${opening}\n${contents}\n${indent(depth)}</${tag}>`;
+    }
+    if (inline || !blockTags.has(tag)) {
+      return `${opening}${[...element.childNodes].map((child) => renderInline(child, depth)).join("")}</${tag}>`;
+    }
+    const contents = renderChildren(element, depth + 1);
+    return contents
+      ? `${indent(depth)}${opening}\n${contents}\n${indent(depth)}</${tag}>`
+      : `${indent(depth)}${opening}</${tag}>`;
+  }
+
+  return `<!doctype html>\n${renderElement(parsed.documentElement, 0, false)}\n`;
 }
 
 filterButtons.forEach((button) => {
@@ -175,8 +480,9 @@ if (dialog) dialog.addEventListener("click", (event) => {
 });
 if (copyButton) copyButton.addEventListener("click", async () => {
   if (!activeTemplate) return;
+  const html = formatCopiedHTML(interactivePreview(activeTemplate));
   try {
-    await navigator.clipboard.writeText(activeTemplate.preview);
+    await navigator.clipboard.writeText(html);
     copyStatus.textContent = "HTML copied — go make it yours.";
     copyButton.innerHTML = '<span aria-hidden="true">✓</span> Copied';
   } catch (error) {
@@ -191,6 +497,25 @@ document.addEventListener("keydown", (event) => {
 });
 
 if (grid) renderTemplates();
+
+if (grid && window.matchMedia("(hover: hover) and (pointer: fine)").matches && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  grid.addEventListener("pointermove", (event) => {
+    const card = event.target.closest(".card-preview");
+    if (!card) return;
+    const bounds = card.getBoundingClientRect();
+    const x = (event.clientX - bounds.left) / bounds.width - 0.5;
+    const y = (event.clientY - bounds.top) / bounds.height - 0.5;
+    card.style.setProperty("--card-tilt-x", `${(x * 3).toFixed(2)}deg`);
+    card.style.setProperty("--card-tilt-y", `${(-y * 3).toFixed(2)}deg`);
+  }, { passive: true });
+  grid.addEventListener("pointerout", (event) => {
+    const card = event.target.closest(".card-preview");
+    if (card && !card.contains(event.relatedTarget)) {
+      card.style.removeProperty("--card-tilt-x");
+      card.style.removeProperty("--card-tilt-y");
+    }
+  });
+}
 
 const componentStage = document.querySelector(".component-stage");
 if (componentStage) {
@@ -236,7 +561,10 @@ if (componentStage) {
     if (settingButton) {
       settingButton.setAttribute("aria-pressed", String(settingButton.getAttribute("aria-pressed") !== "true"));
       settingStatus.textContent = [...componentStage.querySelectorAll(".setting-row")]
-        .map((button) => `${button.querySelector("b").textContent} is ${button.getAttribute("aria-pressed") === "true" ? "on" : "off"}.`)
+        .map((button) => {
+          const label = button.querySelector("b").textContent.replace(/^\d+\s*\/\s*/, "");
+          return `${label} is ${button.getAttribute("aria-pressed") === "true" ? "on" : "off"}.`;
+        })
         .join(" ");
       return;
     }
@@ -246,6 +574,12 @@ if (componentStage) {
       const active = favoriteButton.getAttribute("aria-pressed") !== "true";
       favoriteButton.setAttribute("aria-pressed", String(active));
       favoriteButton.classList.toggle("is-selected", active);
+      return;
+    }
+
+    const actionButton = event.target.closest(".action-demo");
+    if (actionButton) {
+      actionButton.setAttribute("aria-pressed", String(actionButton.getAttribute("aria-pressed") !== "true"));
       return;
     }
 
@@ -260,9 +594,11 @@ if (componentStage) {
       return;
     }
 
-    if (event.target.closest(".toast-demo > button")) {
-      toastDemo.hidden = true;
-      toastStatus.textContent = "Toast dismissed.";
+    const dismissButton = event.target.closest(".toast-demo > button");
+    if (dismissButton) {
+      const toast = dismissButton.closest(".toast-demo");
+      toast.hidden = true;
+      toastStatus.textContent = `${toast.querySelector("b").textContent.replace(/^\d+\s*\/\s*/, "")} dismissed.`;
     }
   });
 }
