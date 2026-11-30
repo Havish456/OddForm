@@ -40,17 +40,25 @@
         <div class="page-hero-foot"><span>PLAIN HTML. CSS. A LITTLE INTERACTION.</span><span>COMPONENTS <b>✳</b></span></div>
       </section>
 
-      <section class="component-intro">
-        <div class="eyebrow"><span class="eyebrow-line"></span> THE PARTS DEPARTMENT</div>
-        <h2>Less scaffolding.<br><span>More character.</span></h2>
-        <p>These are real, responsive interface patterns—not screenshots. Try the controls, switch the palette, and treat every piece as a starting point instead of a rule.</p>
-        <div class="component-facts"><span><b>06</b> COMPONENT FAMILIES</span><span><b>03</b> COLOR DIRECTIONS</span><span><b>00</b> DEPENDENCIES</span></div>
+      <section class="component-index" aria-label="Component family index">
+        <div class="component-index-heading">
+          <div class="eyebrow"><span class="eyebrow-line"></span> INDIVIDUAL FEATURES</div>
+          <p>Six useful parts, each with its own behavior.</p>
+        </div>
+        <nav class="component-index-list" aria-label="Jump to a component">
+          <a href="#demo-actions"><span>01</span><b>Actions</b><i>↗</i></a>
+          <a href="#demo-input"><span>02</span><b>Fields</b><i>↗</i></a>
+          <a href="#demo-content"><span>03</span><b>Cards</b><i>↗</i></a>
+          <a href="#demo-preferences"><span>04</span><b>Switches</b><i>↗</i></a>
+          <a href="#demo-feedback"><span>05</span><b>Feedback</b><i>↗</i></a>
+          <a href="#demo-details"><span>06</span><b>Details</b><i>↗</i></a>
+        </nav>
       </section>
 
       <section class="component-playground" id="component-playground">
         <div class="component-section-heading reveal">
-          <div><div class="eyebrow"><span class="eyebrow-line"></span> THE PLAYGROUND <span class="collection-count">01 — 06</span></div><h2>Mix, match,<br><span>make it yours.</span></h2></div>
-          <p>One compact component system. Three different moods. The controls below change the actual components—not just the labels.</p>
+          <div><div class="eyebrow"><span class="eyebrow-line"></span> THE INDIVIDUALS <span class="collection-count">01 — 06</span></div><h2>Try each part.<br><span>Keep what works.</span></h2></div>
+          <p>Real interface behavior, isolated so you can study it. Swap the palette, press the controls, open the details.</p>
         </div>
 
         <div class="component-stage" data-palette="lime">
@@ -65,17 +73,17 @@
           </div>
 
           <div class="component-grid">
-            <section class="component-card demo-buttons">
+            <section class="component-card demo-buttons" id="demo-actions">
               <div class="component-card-heading"><span class="component-label">01 / ACTIONS</span><span>Buttons</span></div>
               <div class="button-samples">
                 <button type="button" class="button button-primary">Get started <span aria-hidden="true">↗</span></button>
                 <button type="button" class="button button-glass">See how it works <span aria-hidden="true">→</span></button>
-                <button type="button" class="icon-demo" aria-label="Add to favorites">✳</button>
+                <button type="button" class="icon-demo" aria-label="Add to favorites" aria-pressed="false">✳</button>
               </div>
               <p>Clear hierarchy, tactile edges, a little reflected light.</p>
             </section>
 
-            <section class="component-card demo-controls">
+            <section class="component-card demo-controls" id="demo-input">
               <div class="component-card-heading"><span class="component-label">02 / INPUT</span><span>Fields & filters</span></div>
               <label class="demo-field"><span>Your email</span><input type="email" placeholder="you@somewhere.com"></label>
               <div class="demo-filter-row" role="group" aria-label="Example filter options">
@@ -85,27 +93,27 @@
               </div>
             </section>
 
-            <section class="component-card demo-project">
+            <section class="component-card demo-project" id="demo-content">
               <div class="component-card-heading"><span class="component-label">03 / CONTENT</span><span>Feature card</span></div>
               <div class="sample-project-art"><div class="sample-project-orb"></div><span>FORM<br>FOLLOWS<br>FEELING.</span><i>FIELD STUDY № 08</i></div>
               <div class="sample-project-meta"><div><span class="component-label">DIGITAL / 2026</span><h3>Soft Focus</h3></div><button type="button" class="round-arrow" aria-label="View Soft Focus project">↗</button></div>
             </section>
 
-            <section class="component-card demo-toggles">
+            <section class="component-card demo-toggles" id="demo-preferences">
               <div class="component-card-heading"><span class="component-label">04 / PREFERENCES</span><span>Switches</span></div>
               <button type="button" class="setting-row" aria-pressed="true"><span><b>Reduce the noise</b><small>Keep the interface calm and focused.</small></span><i class="toggle-switch"><b></b></i></button>
               <button type="button" class="setting-row" aria-pressed="false"><span><b>Little surprises</b><small>Turn on the details that move.</small></span><i class="toggle-switch"><b></b></i></button>
               <p class="setting-status" id="setting-status" aria-live="polite">Reduce the noise is on. Little surprises is off.</p>
             </section>
 
-            <section class="component-card demo-feedback">
+            <section class="component-card demo-feedback" id="demo-feedback">
               <div class="component-card-heading"><span class="component-label">05 / FEEDBACK</span><span>Toast message</span></div>
               <div class="toast-demo"><span class="toast-symbol">✓</span><span><b>That worked nicely.</b><small>Your changes are right where you left them.</small></span><button type="button" aria-label="Dismiss message">×</button></div>
               <button type="button" class="trigger-toast" id="trigger-toast">Show a toast <span>↗</span></button>
               <p class="toast-status" id="toast-status" aria-live="polite"></p>
             </section>
 
-            <section class="component-card demo-disclosure">
+            <section class="component-card demo-disclosure" id="demo-details">
               <div class="component-card-heading"><span class="component-label">06 / DETAILS</span><span>Disclosure</span></div>
               <details class="demo-details">
                 <summary>What makes a component useful?<span>+</span></summary>

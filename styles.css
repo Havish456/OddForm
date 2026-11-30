@@ -398,13 +398,17 @@ body.motion-enabled .reveal.is-visible { transform: translateY(0); opacity: 1; }
 .component-hero-card-front { top: 57px; left: 119px; transform: rotate(9deg); background: linear-gradient(145deg, #ffffff35, #ffffff09 55%, #72e6dd27); color: var(--white); backdrop-filter: blur(10px); }
 .component-hero-card-front > b { align-self: center; color: var(--cyan); font-size: 59px; font-weight: 400; text-shadow: 0 0 25px #72e6dd78; }
 .component-hero-card-front > i { color: #c8c4d2; font-style: normal; }
-.component-intro { display: grid; grid-template-columns: 1fr 1.1fr; column-gap: 9%; align-items: end; padding: 77px 16% 66px; background: #17171f; }
-.component-intro .eyebrow { grid-column: 1 / -1; margin-bottom: 20px; }
-.component-intro h2, .component-section-heading h2, .component-cta h2 { margin: 0; font-family: var(--display); font-size: clamp(40px, 4.5vw, 56px); font-weight: 500; line-height: .98; letter-spacing: -.075em; }
-.component-intro h2 span, .component-section-heading h2 span, .component-cta h2 span { color: #9996a4; }
-.component-intro > p { max-width: 400px; margin: 0 0 5px; color: #aaa8b6; font-size: 11px; line-height: 1.9; }
-.component-facts { grid-column: 1 / -1; display: flex; gap: clamp(20px, 5vw, 65px); margin-top: 37px; padding-top: 17px; border-top: 1px solid var(--line); color: #9794a3; font-family: var(--mono); font-size: 8px; letter-spacing: .06em; }
-.component-facts b { margin-right: 7px; color: var(--cyan); font-size: 14px; font-weight: 400; }
+.component-index { display: grid; grid-template-columns: 180px 1fr; gap: 55px; align-items: end; padding: 36px 12.5%; border-bottom: 1px solid var(--line); background: #17171f; }
+.component-index-heading { align-self: stretch; display: flex; flex-direction: column; justify-content: space-between; gap: 18px; }
+.component-index-heading p { max-width: 150px; margin: 0; color: #858391; font-size: 9px; line-height: 1.7; }
+.component-index-list { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); border-top: 1px solid #ffffff1c; border-left: 1px solid #ffffff1c; }
+.component-index-list a { min-height: 94px; display: grid; grid-template-columns: 1fr auto; align-content: space-between; padding: 12px 11px 10px; border-right: 1px solid #ffffff1c; border-bottom: 1px solid #ffffff1c; transition: background .2s ease, color .2s ease; }
+.component-index-list a:hover { background: #ffffff08; color: var(--cyan); }
+.component-index-list span { grid-column: 1 / -1; color: #777482; font-family: var(--mono); font-size: 7px; }
+.component-index-list b { font-family: var(--display); font-size: 12px; }
+.component-index-list i { color: #777482; font-size: 11px; font-style: normal; }
+.component-section-heading h2, .component-cta h2 { margin: 0; font-family: var(--display); font-size: clamp(40px, 4.5vw, 56px); font-weight: 500; line-height: .98; letter-spacing: -.075em; }
+.component-section-heading h2 span, .component-cta h2 span { color: #9996a4; }
 .component-playground { padding: 78px 12.5% 85px; background: var(--paper); color: var(--ink); }
 .component-section-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 30px; margin-bottom: 31px; }
 .component-section-heading .eyebrow { margin-bottom: 18px; color: #5c5968; }
@@ -429,8 +433,8 @@ body.motion-enabled .reveal.is-visible { transform: translateY(0); opacity: 1; }
 .palette-swatches > span[data-color="surface"] { background: var(--demo-soft); }
 .palette-swatches > span[data-color="ink"] { background: var(--demo-ink); }
 .palette-swatches code { margin-left: 4px; color: var(--demo-muted); font-family: var(--mono); font-size: 7px; }
-.component-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: #17171e1a; }
-.component-card { min-width: 0; padding: 23px; background: var(--demo-surface); color: var(--demo-ink); }
+.component-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: #17171e1a; }
+.component-card { min-width: 0; min-height: 245px; scroll-margin-top: 95px; padding: 23px; background: var(--demo-surface); color: var(--demo-ink); }
 .component-card-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 21px; color: var(--demo-ink); font-family: var(--display); font-size: 13px; font-weight: 600; }
 .component-card-heading .component-label { font-weight: 400; }
 .button-samples { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
@@ -493,7 +497,8 @@ body.motion-enabled .reveal.is-visible { transform: translateY(0); opacity: 1; }
 
 @media (max-width: 900px) {
   .component-hero-art { margin-right: 0; transform: scale(.85); }
-  .component-intro { padding-right: 10%; padding-left: 10%; }
+  .component-index { grid-template-columns: 140px 1fr; gap: 25px; padding-right: 8%; padding-left: 8%; }
+  .component-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .component-playground { padding-right: 8%; padding-left: 8%; }
 }
 @media (max-width: 680px) {
@@ -501,10 +506,11 @@ body.motion-enabled .reveal.is-visible { transform: translateY(0); opacity: 1; }
   .components-hero { min-height: 450px; }
   .components-hero h1 { font-size: clamp(45px, 10.5vw, 61px); }
   .component-hero-art { position: absolute; right: -44px; bottom: 29px; transform: scale(.62); transform-origin: center; opacity: .43; }
-  .component-intro { grid-template-columns: 1fr; gap: 14px; padding: 57px 23px; }
-  .component-intro .eyebrow { margin-bottom: 8px; }
-  .component-intro h2 { font-size: 43px; }
-  .component-facts { flex-wrap: wrap; gap: 14px 20px; margin-top: 15px; font-size: 7px; }
+  .component-index { grid-template-columns: 1fr; gap: 18px; padding: 29px 23px; }
+  .component-index-heading { flex-direction: row; align-items: center; }
+  .component-index-heading p { max-width: 180px; text-align: right; }
+  .component-index-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .component-index-list a { min-height: 78px; }
   .component-playground { padding: 59px 18px 65px; }
   .component-section-heading { align-items: flex-start; flex-direction: column; gap: 12px; }
   .component-section-heading h2 { font-size: 42px; }
